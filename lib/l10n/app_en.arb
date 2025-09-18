@@ -1,0 +1,14 @@
+{
+  "@@locale": "en",
+  "appTitle": "ChatPad",
+  "@appTitle": { "description": "Application title" },
+
+  "notes": "Notes",
+  "@notes": { "description": "Tab label for notes list" },
+
+  "rooms": "Rooms",
+  "@rooms": { "description": "Tab label for chat rooms" },
+
+  "addNote": "Add note",
+  "@addNote": { "description": "Button to add a new note" }
+}

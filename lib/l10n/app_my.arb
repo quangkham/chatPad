@@ -1,0 +1,14 @@
+{
+  "@@locale": "my",
+  "appTitle": "ChatPad",
+  "@appTitle": { "description": "Application title" },
+
+  "notes": "မှတ်စုများ",
+  "@notes": { "description": "Tab label for notes list" },
+
+  "rooms": "စကားပြောခန်းများ",
+  "@rooms": { "description": "Tab label for chat rooms" },
+
+  "addNote": "မှတ်စု ထည့်ရန်",
+  "@addNote": { "description": "Button to add a new note" }
+}
