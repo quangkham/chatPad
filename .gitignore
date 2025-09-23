@@ -1,0 +1,49 @@
+# Flutter & Dart tool directories
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.fvm/
+.melos_tool
+
+# Build outputs
+build/
+android/app/debug
+android/app/profile
+android/app/release
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Pods/
+macos/Flutter/ephemeral/
+web/.dart_tool/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+**/GeneratedPluginRegistrant.*
+**/generated_plugin_registrant.*
+
+# Coverage reports
+coverage/
+
+# IntelliJ & VS Code
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Xcode
+**/xcuserdata/
+**/DerivedData/
+
+# Misc
+*.lock
+*.log
+.dartdoc/
+.DS_Store
+*.tmp
+
+# Firebase / Google service configs (if needed)
+**/google-services.json
+**/GoogleService-Info.plist
