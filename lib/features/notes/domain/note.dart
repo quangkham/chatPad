@@ -2,23 +2,41 @@ import 'package:hive_ce/hive.dart';
 
 @HiveType(typeId: 1)
 class Note extends HiveObject {
-  String id;
-  String title;
-  String body;
-  int updatedAtMs;
-
   Note({
     required this.id,
     required this.title,
-    required this.body,
+    required this.content,
+    required this.createdAtMs,
     required this.updatedAtMs,
   });
 
-  Note copyWith({String? id, String? title, String? body, int? updatedAtMs}) {
+  @HiveField(0)
+  final String id;
+
+  @HiveField(1)
+  final String title;
+
+  @HiveField(2)
+  final String content;
+
+  @HiveField(3)
+  final int createdAtMs;
+
+  @HiveField(4)
+  final int updatedAtMs;
+
+  Note copyWith({
+    String? id,
+    String? title,
+    String? content,
+    int? createdAtMs,
+    int? updatedAtMs,
+  }) {
     return Note(
       id: id ?? this.id,
       title: title ?? this.title,
-      body: body ?? this.body,
+      content: content ?? this.content,
+      createdAtMs: createdAtMs ?? this.createdAtMs,
       updatedAtMs: updatedAtMs ?? this.updatedAtMs,
     );
   }

@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:hive_ce_flutter/hive_flutter.dart';
-import 'package:chatpad/features/notes/hive/hive_register.g.dart';
+
+import 'features/notes/hive/register_adapters.dart';
 
 import 'shared/theme.dart';
 import 'core/navigation/app_router.dart';
@@ -10,9 +11,9 @@ import 'features/notes/domain/note.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  // Initialize Hive
+  // Initialize Hive and register type adapters
   await Hive.initFlutter();
-  Hive.registerAdapters();
+  registerNoteAdapters();
   await Hive.openBox<Note>('notes');
   runApp(const ProviderScope(child: ChatPadApp()));
 }

@@ -9,19 +9,29 @@ class ChatRoomPage extends StatelessWidget {
     return Scaffold(
       body: CustomScrollView(
         slivers: [
-          SliverAppBar(pinned: true, title: Text('Room: $roomId')),
+          SliverAppBar(pinned: true, title: Text(': $roomId')),
           SliverFillRemaining(
             hasScrollBody: true,
             child: Column(
               children: [
-                const Expanded(child: Center(child: Text('Messages appear here'))),
+                const Expanded(
+                  child: Center(child: Text('Messages appear here')),
+                ),
                 SafeArea(
                   child: Row(
                     children: [
-                      const Expanded(child: Padding(
-                        padding: EdgeInsets.all(8), child: TextField(decoration: InputDecoration(hintText: 'Type...')),
-                      )),
-                      IconButton(onPressed: () {}, icon: const Icon(Icons.send)),
+                      const Expanded(
+                        child: Padding(
+                          padding: EdgeInsets.all(8),
+                          child: TextField(
+                            decoration: InputDecoration(hintText: 'Type...'),
+                          ),
+                        ),
+                      ),
+                      IconButton(
+                        onPressed: () {},
+                        icon: const Icon(Icons.send),
+                      ),
                     ],
                   ),
                 ),
